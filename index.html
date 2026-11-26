@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <!-- Pengaturan dasar halaman -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Penerimaan Santri Baru 2027/2028 | Pondok Pesantren Mardhotullah Al Islamy</title>
+  <meta name="description" content="Sistem Penerimaan Santri Baru Pondok Pesantren Mardhotullah Al Islamy, Gunungkidul. MTs Tahfidz Al-Qur'an dan SMK Agribisnis Ternak Unggas. Tahun Ajaran 2027/2028.">
+  <link rel="icon" type="image/png" href="favicon.png">
+
+  <!-- Font dari Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- File CSS kita sendiri -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ===================== NAVIGASI ===================== -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#beranda" class="brand">
+        <img src="images/logo-seal.png" alt="Logo Pondok Pesantren Mardhotullah Al Islamy">
+        <span>
+          <strong>Mardhotullah Al Islamy</strong>
+          <small>Penerimaan Santri Baru</small>
+        </span>
+      </a>
+
+      <!-- Tombol menu untuk layar HP -->
+      <button class="menu-toggle" id="menuToggle" aria-label="Buka menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="#profil">Profil</a>
+        <a href="#program">Program</a>
+        <a href="#galeri">Galeri</a>
+        <a href="#biaya">Biaya</a>
+        <a href="#alur">Alur Daftar</a>
+        <a href="#kontak">Kontak</a>
+        <a href="https://www.canvaqr.com/RGTgJe6iZs" target="_blank" rel="noopener" class="btn btn-accent btn-small">Daftar</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ===================== HERO / BERANDA ===================== -->
+    <section class="hero" id="beranda">
+      <div class="container hero-inner">
+        <div class="hero-text">
+          <p class="eyebrow">Sistem Penerimaan Santri Baru</p>
+          <h1>Tahun Ajaran <span>2027/2028</span></h1>
+          <p class="tagline">Hafal Qur'an, Jago IT, Berjiwa Entrepreneur</p>
+          <p class="lead">Pondok Pesantren Mardhotullah Al Islamy, Wonosari, Gunungkidul. Mendidik dengan Al-Qur'an, membentuk karakter.</p>
+
+          <!-- Status gelombang diisi otomatis oleh script.js -->
+          <p class="status" id="statusGelombang">Pendaftaran dibuka</p>
+
+          <div class="hero-buttons">
+            <a href="https://www.canvaqr.com/RGTgJe6iZs" target="_blank" rel="noopener" class="btn btn-accent">Daftar Sekarang</a>
+            <a href="#biaya" class="btn btn-outline">Lihat Biaya</a>
+          </div>
+        </div>
+
+        <div class="hero-image">
+          <img src="images/santri-prestasi.png" alt="Santri berprestasi memegang piala juara umum">
+        </div>
+      </div>
+
+      <!-- Kartu jadwal gelombang -->
+      <div class="container waves">
+        <article class="wave-card" data-mulai="2026-10-15" data-selesai="2026-12-31">
+          <h3>Gelombang Inden</h3>
+          <p>15 Oktober 2026 – 31 Desember 2026</p>
+        </article>
+        <article class="wave-card" data-mulai="2027-01-01" data-selesai="2027-03-31">
+          <h3>Gelombang I</h3>
+          <p>1 Januari 2027 – 31 Maret 2027</p>
+        </article>
+        <article class="wave-card">
+          <h3>Gelombang II</h3>
+          <p>Dibuka apabila kuota belum terpenuhi</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- ===================== PROFIL ===================== -->
+    <section class="section" id="profil">
+      <div class="container two-col">
+        <div>
+          <p class="section-label">Profil Pesantren</p>
+          <h2>Pondok Pesantren Mardhotullah Al Islamy</h2>
+          <p>Pondok Pesantren Mardhotullah Al Islamy merupakan lembaga pendidikan Islam yang memadukan pendidikan formal, pembelajaran Al-Qur'an, pembentukan karakter Islami, serta pengembangan keterampilan dan teknologi.</p>
+          <p>Melalui program MTs Tahfidz Al-Qur'an dan SMK Agribisnis Ternak Unggas, santri dibimbing menjadi generasi berilmu, berakhlak mulia, mandiri, dan siap menghadapi tantangan zaman.</p>
+          <div class="values">
+            <span>Iman</span><span>Ilmu</span><span>Akhlak</span><span>Keterampilan</span>
+          </div>
+        </div>
+        <img class="rounded-photo" src="images/kajian-masjid.jpg" alt="Santri mengikuti kajian di masjid pondok">
+      </div>
+
+      <div class="container visi-misi">
+        <div class="card card-green">
+          <h3>Visi</h3>
+          <p>Menjadi lembaga pendidikan Islam yang melahirkan generasi Qur'ani, berakhlak mulia, berilmu, mandiri, serta unggul dalam keterampilan dan teknologi untuk menghadapi masa depan.</p>
+        </div>
+        <div class="card card-blue">
+          <h3>Misi</h3>
+          <ul>
+            <li>Membentuk generasi Qur'ani melalui pembelajaran dan hafalan Al-Qur'an serta hadits.</li>
+            <li>Menanamkan nilai ibadah, adab, akhlak Islami, kedisiplinan, dan kemandirian.</li>
+            <li>Memadukan pendidikan agama dengan pendidikan formal yang berkualitas.</li>
+            <li>Mengembangkan keterampilan, kewirausahaan, dan literasi teknologi untuk bekal masa depan.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== PROGRAM UNGGULAN ===================== -->
+    <section class="section section-tinted" id="program">
+      <div class="container">
+        <p class="section-label center">Program Unggulan</p>
+        <h2 class="center">Enam Bekal untuk Masa Depan Santri</h2>
+
+        <div class="grid-3">
+          <div class="feature">
+            <span class="num">01</span>
+            <h3>Tahfidzul Qur'an dan Hadits</h3>
+            <p>Membimbing santri mempelajari dan menghafal Al-Qur'an serta hadits sebagai pedoman hidup.</p>
+          </div>
+          <div class="feature">
+            <span class="num">02</span>
+            <h3>Pembinaan Ibadah dan Akhlak</h3>
+            <p>Menanamkan kebiasaan ibadah, adab Islami, kedisiplinan, tanggung jawab, dan karakter mulia.</p>
+          </div>
+          <div class="feature">
+            <span class="num">03</span>
+            <h3>Bahasa Arab</h3>
+            <p>Mengenalkan kemampuan dasar bahasa Arab untuk menunjang pembelajaran agama.</p>
+          </div>
+          <div class="feature">
+            <span class="num">04</span>
+            <h3>Agribisnis Ternak Unggas</h3>
+            <p>Membekali santri dengan keterampilan praktik peternakan, kemandirian, dan kewirausahaan.</p>
+          </div>
+          <div class="feature">
+            <span class="num">05</span>
+            <h3>Teknologi dan Bisnis Digital</h3>
+            <p>Mengenalkan teknologi informasi, koding, kecerdasan buatan (AI), serta bisnis digital.</p>
+          </div>
+          <div class="feature">
+            <span class="num">06</span>
+            <h3>Olahraga dan Bela Diri</h3>
+            <p>Mengembangkan kedisiplinan, kebugaran, keberanian, dan sportivitas melalui Tapak Suci dan Yongmoodo.</p>
+          </div>
+        </div>
+
+        <!-- Dua jalur pendidikan -->
+        <h2 class="center jalur-title">Dua Jalur Pendidikan, Satu Tujuan</h2>
+        <p class="center muted">Membentuk generasi Qur'ani yang berilmu, berakhlak, terampil, dan mandiri.</p>
+
+        <div class="grid-2">
+          <article class="jalur">
+            <img src="images/mts-tahfidz.jpg" alt="Santri MTs Tahfidz Al-Qur'an">
+            <div class="jalur-body">
+              <h3>MTs Tahfidz Al-Qur'an</h3>
+              <p>Pendidikan formal dan pembinaan Qur'ani melalui kerja sama dengan MTs Muhammadiyah Wonosari.</p>
+              <h4>Target Pembelajaran</h4>
+              <ul class="check-list">
+                <li>Hafalan Al-Qur'an minimal 5 juz</li>
+                <li>Hafalan 100 hadis</li>
+                <li>Dasar-dasar bahasa Arab</li>
+                <li>Pembinaan ibadah dan adab</li>
+                <li>Penguatan karakter dan kedisiplinan</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="jalur">
+            <img src="images/smk-agribisnis.jpg" alt="Santri SMK belajar di laboratorium komputer">
+            <div class="jalur-body">
+              <h3>SMK Agribisnis Ternak Unggas</h3>
+              <p>Memiliki keterampilan, wawasan teknologi, dan jiwa kewirausahaan. Berlokasi di Playen, Gunungkidul.</p>
+              <h4>Target Pembelajaran</h4>
+              <ul class="check-list">
+                <li>Hafalan Al-Qur'an hingga 10 juz</li>
+                <li>Pembelajaran Kitabul Jami'</li>
+                <li>Keterampilan agribisnis ternak unggas</li>
+                <li>Bisnis digital dan kewirausahaan</li>
+                <li>IT, coding, dan pengenalan AI</li>
+                <li>Persiapan kerja dan usaha mandiri</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== GALERI ===================== -->
+    <section class="section" id="galeri">
+      <div class="container">
+        <p class="section-label center">Galeri</p>
+        <h2 class="center">Kegiatan dan Fasilitas</h2>
+
+        <!-- Tombol filter galeri (diatur oleh script.js) -->
+        <div class="tabs">
+          <button class="tab active" data-filter="semua">Semua</button>
+          <button class="tab" data-filter="kegiatan">Kegiatan</button>
+          <button class="tab" data-filter="fasilitas">Fasilitas</button>
+        </div>
+
+        <div class="gallery" id="gallery">
+          <figure data-kategori="kegiatan"><img src="images/kegiatan-kajian.jpg" alt="Kajian bersama di masjid" loading="lazy"><figcaption>Kajian</figcaption></figure>
+          <figure data-kategori="kegiatan"><img src="images/kegiatan-kelas.jpg" alt="Kegiatan belajar di kelas" loading="lazy"><figcaption>Belajar di kelas</figcaption></figure>
+          <figure data-kategori="kegiatan"><img src="images/kegiatan-komputer.jpg" alt="Santri belajar komputer" loading="lazy"><figcaption>Belajar IT</figcaption></figure>
+          <figure data-kategori="kegiatan"><img src="images/kegiatan-ternak.jpg" alt="Praktik ternak unggas" loading="lazy"><figcaption>Praktik ternak unggas</figcaption></figure>
+          <figure data-kategori="kegiatan"><img src="images/kegiatan-tapak-suci.jpg" alt="Latihan bela diri Tapak Suci" loading="lazy"><figcaption>Tapak Suci</figcaption></figure>
+          <figure data-kategori="kegiatan"><img src="images/kegiatan-kebun.jpg" alt="Kegiatan berkebun" loading="lazy"><figcaption>Berkebun</figcaption></figure>
+          <figure data-kategori="kegiatan"><img src="images/kegiatan-bersama.jpg" alt="Foto bersama santri dan pengajar" loading="lazy"><figcaption>Kegiatan bersama</figcaption></figure>
+          <figure data-kategori="fasilitas"><img src="images/fasilitas-gedung.jpg" alt="Gedung pondok pesantren" loading="lazy"><figcaption>Gedung pondok</figcaption></figure>
+          <figure data-kategori="fasilitas"><img src="images/fasilitas-pendopo.jpg" alt="Pendopo joglo" loading="lazy"><figcaption>Pendopo</figcaption></figure>
+          <figure data-kategori="fasilitas"><img src="images/fasilitas-asrama.jpg" alt="Gedung asrama berwarna hijau" loading="lazy"><figcaption>Gedung asrama</figcaption></figure>
+          <figure data-kategori="fasilitas"><img src="images/fasilitas-lab-komputer.jpg" alt="Laboratorium komputer" loading="lazy"><figcaption>Lab komputer</figcaption></figure>
+          <figure data-kategori="fasilitas"><img src="images/fasilitas-perpustakaan.jpg" alt="Perpustakaan" loading="lazy"><figcaption>Perpustakaan</figcaption></figure>
+          <figure data-kategori="fasilitas"><img src="images/fasilitas-rak-kitab.jpg" alt="Rak kitab" loading="lazy"><figcaption>Koleksi kitab</figcaption></figure>
+          <figure data-kategori="fasilitas"><img src="images/fasilitas-saung.jpg" alt="Saung belajar" loading="lazy"><figcaption>Saung belajar</figcaption></figure>
+          <figure data-kategori="fasilitas"><img src="images/fasilitas-kandang.jpg" alt="Kandang ternak unggas" loading="lazy"><figcaption>Kandang unggas</figcaption></figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== BIAYA ===================== -->
+    <section class="section section-dark" id="biaya">
+      <div class="container">
+        <p class="section-label center light">Informasi Pembiayaan</p>
+        <h2 class="center">Rincian Biaya Masuk Santri Baru</h2>
+        <p class="center muted-light">Investasi terbaik untuk masa depan anak Anda.</p>
+
+        <div class="table-wrap">
+          <table class="fee-table">
+            <thead>
+              <tr>
+                <th>No.</th>
+                <th>Komponen Pembiayaan</th>
+                <th>Gelombang Inden</th>
+                <th>Gelombang I</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td>1</td><td>Uang Gedung</td><td>Rp2.000.000</td><td>Rp2.500.000</td></tr>
+              <tr><td>2</td><td>Seragam (4 stel)</td><td>Rp1.250.000</td><td>Rp1.250.000</td></tr>
+              <tr><td>3</td><td>SPP Bulan Juli</td><td>Rp500.000</td><td>Rp500.000</td></tr>
+              <tr><td>4</td><td>MPLP</td><td>Rp250.000</td><td>Rp250.000</td></tr>
+              <tr><td>5</td><td>Ekstrakurikuler</td><td>Rp200.000</td><td>Rp200.000</td></tr>
+            </tbody>
+            <tfoot>
+              <tr><td></td><td>Total Biaya Masuk</td><td>Rp4.200.000</td><td>Rp4.700.000</td></tr>
+            </tfoot>
+          </table>
+        </div>
+        <p class="note">Catatan: biaya kitab menyesuaikan jenjang/kelas.</p>
+
+        <div class="promo">
+          <strong>PROMO</strong>
+          <span>Diskon <b>50%</b> uang gedung untuk 10 pendaftar pertama!</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== ALUR & BEASISWA ===================== -->
+    <section class="section" id="alur">
+      <div class="container grid-2 align-start">
+        <div>
+          <p class="section-label">Alur Pendaftaran</p>
+          <h2>Lima Langkah Mendaftar</h2>
+          <ol class="steps">
+            <li>Membayar biaya pendaftaran <strong>Rp150.000</strong>.</li>
+            <li>Mengisi formulir pendaftaran.</li>
+            <li>Mengirim foto/video bacaan Al-Qur'an.</li>
+            <li>Mengikuti wawancara dan seleksi.</li>
+            <li>Menerima pengumuman hasil seleksi.</li>
+          </ol>
+          <p class="info-box"><strong>Ketentuan:</strong> calon santri wajib memiliki perangkat belajar berupa HP, tablet, atau laptop.</p>
+        </div>
+
+        <div class="card card-green beasiswa">
+          <h3>Program Beasiswa</h3>
+          <ul class="check-list light">
+            <li>Anak yatim</li>
+            <li>Keluarga kurang mampu</li>
+            <li>Putra daerah Gunungkidul</li>
+            <li>Prestasi tahfidz</li>
+          </ul>
+          <p class="small"><em>Syarat dan ketentuan berlaku.</em></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== KONTAK / CTA ===================== -->
+    <section class="cta" id="kontak">
+      <div class="container cta-inner">
+        <div>
+          <h2>Daftarkan Dirimu Sekarang</h2>
+          <p>Isi formulir pendaftaran secara online, atau hubungi Panitia SPMB untuk bertanya.</p>
+          <a href="https://www.canvaqr.com/RGTgJe6iZs" target="_blank" rel="noopener" class="btn btn-accent">Isi Formulir Pendaftaran</a>
+
+          <div class="contacts">
+            <a class="contact" href="https://wa.me/6281391357346" target="_blank" rel="noopener">
+              <span class="icon">WA</span>
+              <span><strong>Ust. Ali Usman</strong><br>0813 9135 7346</span>
+            </a>
+            <a class="contact" href="https://wa.me/6281327103209" target="_blank" rel="noopener">
+              <span class="icon">WA</span>
+              <span><strong>Ust. Denny</strong><br>0813 2710 3209</span>
+            </a>
+            <a class="contact" href="https://www.instagram.com/mardhotullah.gk" target="_blank" rel="noopener">
+              <span class="icon">IG</span>
+              <span><strong>Instagram</strong><br>@mardhotullah.gk</span>
+            </a>
+          </div>
+        </div>
+        <img class="cta-image" src="images/ustadz.png" alt="">
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-logos">
+        <img src="images/logo-pondok.png" alt="Pondok Pesantren Mardhotullah Al Islamy">
+        <img src="images/logo-smk.png" alt="SMK Mardhotullah Playen">
+      </div>
+      <p>Pondok Pesantren Mardhotullah Al Islamy · Wonosari, Gunungkidul, D.I. Yogyakarta</p>
+      <p class="small">© <span id="tahun"></span> Panitia SPMB Mardhotullah Al Islamy</p>
+    </div>
+  </footer>
+
+  <!-- File JavaScript diletakkan di akhir agar halaman tampil lebih cepat -->
+  <script src="script.js"></script>
+</body>
+</html>
